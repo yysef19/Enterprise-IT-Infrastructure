@@ -7,7 +7,7 @@
   [![Jira Service Management](https://img.shields.io/badge/Jira%20Service%20Management-Cloud-0052CC?style=flat-square&logo=jirasoftware&logoColor=white)](Jira-ITSM-Configuration.md)
   [![ITIL](https://img.shields.io/badge/ITIL-Incident%20%7C%20Service%20Request-2B579A?style=flat-square)](Jira-ITSM-Configuration.md)
   [![SLA](https://img.shields.io/badge/SLA-First%20Response%20%7C%20Resolution-0078D6?style=flat-square)](Jira-ITSM-Configuration.md)
-    <img src="screenshots/01-Jira-JSM-Project-Overview.png" alt="Karem IT Helpdesk - Jira Service Management Project Overview" width="85%" />
+    <img src="screenshots/lab-banner.png" alt="Jira Service Management Project Overview" width="85%" />
 
 </div>
 
@@ -26,21 +26,9 @@ This module documents the **Jira Service Management (JSM)** control plane, **Kar
 ---
 
 ## 🏗️ Service Desk Architecture
-
-```text
-                  [ Atlassian Cloud — Jira Service Management ]
-                        Karem IT Helpdesk  (Key: KITH)
-                                      │
-          ┌───────────────────────────┼───────────────────────────┐
-          ▼                           ▼                           ▼
-┌───────────────────┐       ┌───────────────────┐       ┌───────────────────┐
-│   Youssef Karem   │       │    Sara Jack      │       │   Mohamed Eslam   │
-│  Administrators   │       │ Service Desk Team │       │ Service Desk Team │
-│ Infrastructure    │       │ Cloud & Identity  │       │ Network & Endpoint│
-└───────────────────┘       └───────────────────┘       └───────────────────┘
-
-Employee Portal ─► 7 Request Types ─► KITH: Service Request Fulfilment ─► SLAs
-```
+<div align="center">
+  <img src="assets/architecture.svg" alt="Karem IT Helpdesk service desk architecture" width="85%" />
+</div>
 
 | Component | Details |
 | --- | --- |
