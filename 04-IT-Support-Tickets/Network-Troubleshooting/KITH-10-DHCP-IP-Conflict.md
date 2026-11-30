@@ -1,4 +1,4 @@
-# KITH-10: APIPA Address - DHCP Scope Exhaustion
+# KITH-10: DHCP IP Address Assignment Failure & APIPA (169.254.x.x) Remediation
 
 ## Ticket Metadata
 
