@@ -16,6 +16,7 @@
 ## ✨ Overview
 
 This lab documents the ground-up setup and administration of a corporate Windows domain (`karem.com`). It covers core **Tier 1 / Tier 2 IT Support** tasks including Active Directory design, Group Policy hardening, NTFS permissions, domain join, RSAT remote management, and least-privilege delegation.
+* **Automation Script:** [`Bulk-AD-Onboarding.ps1`](./Bulk-AD-Onboarding.ps1) — PowerShell script for automated bulk Active Directory user provisioning and security group assignment from CSV.
 
 > 📄 **Full Documentation & Screenshots:** View the complete 11-phase walkthrough in **[`Helpdesk-Lab.md`](Helpdesk-Lab.md)**.
 
@@ -52,6 +53,7 @@ This lab documents the ground-up setup and administration of a corporate Windows
 
 * **[`Helpdesk-Lab.md`](Helpdesk-Lab.md)** — Detailed step-by-step technical documentation, command reference, and troubleshooting log.
 * **[`Helpdesk-Lab-Screenshots/`](Helpdesk-Lab-Screenshots/)** — 11 sequential verification screenshots (`01` through `11`).
+* **[`Bulk-AD-Onboarding.ps1`](Bulk-AD-Onboarding.ps1)** — automated bulk Active Directory user provisioning and security group assignment from CSV.
 
 ---
 
