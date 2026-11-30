@@ -129,6 +129,10 @@ Every runbook follows one structure: metadata, reported issue, root cause analys
 - Change accountability: every build action traceable to a ticket
 
 ---
+## Lab Constraints & Lessons Learned
+* **Host Resource Optimization:** `DC-01` was provisioned with 2 GB RAM on a VMware NAT network to balance concurrent virtual machines on the host workstation (acknowledging that production Domain Controllers require static IP addressing and dedicated memory).
+* **Dynamic IP & DNS Troubleshooting:** During lab testing, a DHCP lease shift on the Domain Controller (`.139` to `.137`) temporarily disrupted client domain resolution, reinforcing how strictly Active Directory authentication depends on accurate DNS server bindings.
+* **Hybrid Identity Enforcement:** Verified firsthand that Entra ID `Security Defaults` must be disabled before enforcing granular `Conditional Access` policies.
 
 ## 👤 Author
 
