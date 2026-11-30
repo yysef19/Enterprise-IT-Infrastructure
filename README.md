@@ -1,4 +1,4 @@
-![Enterprise IT Infrastructure & Helpdesk Operations](./screenshots/banner.png)
+![Enterprise IT Infrastructure & Helpdesk Operations](./screenshots/banner.jpg)
 
 <div align="center">
 
