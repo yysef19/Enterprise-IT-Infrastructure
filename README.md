@@ -63,7 +63,7 @@ flowchart LR
 ---
 
 ## 👥 Support Team & Operational Governance
-
+> **Lab Scope & Simulation Note:** This is a **solo end-to-end home lab** built, configured, and documented entirely by **Youssef Karem**. To accurately simulate real-world ITIL ticket triage, departmental routing, and multi-agent queues inside Jira Service Management (`KITH`), two simulated technician accounts (`sjack04` and `meslam03`) were created alongside the primary administrator account (`Youssef Karem`) to model realistic workload distribution across technical domains.
 Access follows least privilege: `Administrators` hold full project and configuration control, while `Service Desk Team` members work and resolve tickets without administrative rights over the project configuration.
 
 | Engineer | Jira Role | Function | Primary Scope | Tickets |
