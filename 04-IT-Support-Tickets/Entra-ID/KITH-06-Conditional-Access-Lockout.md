@@ -35,7 +35,7 @@ A remote user was unable to access Microsoft 365 and received a Conditional Acce
 
 > Hi,
 > 
-> > Reviewed your Entra ID sign-in logs and confirmed the block (Error 53003) occurred because your connection originated outside our corporate Named Locations. After verifying your identity, we temporarily added your current trusted IP to the Conditional Access allowlist. Please refresh your browser and sign in to SharePoint Online again.
+> Reviewed your Entra ID sign-in logs and confirmed the block (Error 53003) occurred because your connection originated outside our corporate Named Locations. After verifying your identity, we temporarily added your current trusted IP to the Conditional Access allowlist. Please refresh your browser and sign in to SharePoint Online again.
 > 
 > Regards,
 > Sara Jack - Karem IT Helpdesk
