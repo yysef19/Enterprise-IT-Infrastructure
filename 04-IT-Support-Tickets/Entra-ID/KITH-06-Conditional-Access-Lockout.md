@@ -8,7 +8,7 @@
 | **Project** | Karem IT Helpdesk (`KITH`) |
 | **Category** | Entra ID |
 | **Assigned Engineer** | Sara Jack (`sjack04`) |
-| **Priority** | High |
+| **Priority** | Medium |
 | **Status** | Resolved |
 
 ## Reported Issue
