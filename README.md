@@ -57,7 +57,7 @@ flowchart LR
 | **[`00-ITSM-Jira-Configuration`](./00-ITSM-Jira-Configuration/README.md)**<br/>[Technical reference](./00-ITSM-Jira-Configuration/Jira-ITSM-Configuration.md) | Jira Service Management (Cloud), ITIL Incident and Service Request template | `KITH` project, request types, queues, RBAC (`Administrators` / `Service Desk Team`), two SLA policies, customer portal | **Control plane.** Governs and audits every change in modules `01`–`03`. |
 | **[`01-Windows-Helpdesk-Lab`](./01-Windows-Helpdesk-Lab/README.md)**<br/>[Technical reference](./01-Windows-Helpdesk-Lab/Helpdesk-Lab.md) | Windows Server 2022, Windows 10 Enterprise, AD DS, DNS, Group Policy, NTFS, RSAT | `karem.com` domain, OU design (IT, HR, Sales), HR security GPO, share permissions and mapped drive, domain join, delegation of control, 11-phase verification log | **On-premises core.** Identity and policy foundation for the whole environment. |
 | **[`02-RMM-Endpoint-Management`](./02-RMM-Endpoint-Management/README.md)**<br/>[Technical reference](./02-RMM-Endpoint-Management/RMM-Lab.md) | Action1 RMM, Windows Server 2022, Windows 10 | Agent rollout, hardware and software inventory, CVE vulnerability scan, silent software deployment, managed reboot, 5-phase verification log | **Endpoint plane.** Patch compliance and remote automation across the domain. |
-| **[`03-Microsoft-365-Administration`](./03-Microsoft-365-Administration/README.md)**<br/>[Technical reference](./03-Microsoft-365-Administration/M365-Hybrid-Walkthrough.md) | Microsoft 365 Business Premium, Entra ID, Entra Connect Sync, Exchange Online, Teams, Intune | Custom UPN suffix, hybrid identity sync, license assignment, Security Defaults (MFA), shared mailbox delegation, Teams policy, Intune compliance | **Cloud and hybrid identity plane.** Extends the on-premises directory into Microsoft 365. |
+| **[`03-Microsoft-365-Administration`](./03-Microsoft-365-Administration/README.md)**<br/>[Technical reference](./03-Microsoft-365-Administration/M365-Hybrid-Walkthrough.md) | Microsoft 365 Business Premium, Entra ID, Entra Connect Sync, Exchange Online, Teams, Intune | Custom UPN suffix, hybrid identity sync, license assignment, Conditional Access (MFA), shared mailbox delegation, Teams policy, Intune compliance | **Cloud and hybrid identity plane.** Extends the on-premises directory into Microsoft 365. |
 | **[`04-IT-Support-Tickets`](./04-IT-Support-Tickets/README.md)** | Jira Service Management, Active Directory, Entra ID, Microsoft 365, Action1, DNS/DHCP, GPO | 12 ticket runbooks (`KITH-1`–`KITH-12`), master queue and dashboard screenshots | **Operational validation.** Proves the environment works under live support load. |
 
 ---
@@ -107,7 +107,7 @@ Every runbook follows one structure: metadata, reported issue, root cause analys
 
 **☁️ Hybrid Cloud & M365 Administration**
 - Entra Connect Sync with a custom UPN suffix and AD group replication
-- Microsoft 365 license assignment, Security Defaults (MFA baseline), and tenant governance
+- Microsoft 365 license assignment, Conditional Access (MFA baseline), and tenant governance
 - Exchange Online shared mailboxes with Full Access and Send As delegation
 - Teams policy governance and Intune MDM enrollment with compliance enforcement
 
