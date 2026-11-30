@@ -35,7 +35,7 @@ This section summarizes the operational ticket validation executed in **Jira Ser
 | `KITH-3` | [Remote Software Deployment (Chrome Enterprise & 7-Zip)](./RMM/KITH-03-Remote-Software-Deployment.md) | RMM (Action1) | Youssef Karem | Medium | Resolved |
 | `KITH-4` | [Windows Security Patching (Critical Cumulative Updates)](./RMM/KITH-04-Windows-Security-Patching.md) | RMM (Action1) | Youssef Karem | High | Completed |
 | `KITH-5` | [MFA Reset (Lost Authenticator Access)](./Entra-ID/KITH-05-MFA-Reset.md) | Entra ID | Sara Jack (`sjack04`) | High | Resolved |
-| `KITH-6` | [Conditional Access Lockout (Error 53003)](./Entra-ID/KITH-06-Conditional-Access-Lockout.md) | Entra ID | Sara Jack (`sjack04`) | High | Resolved |
+| `KITH-6` | [Conditional Access Lockout (Error 53003)](./Entra-ID/KITH-06-Conditional-Access-Lockout.md) | Entra ID | Sara Jack (`sjack04`) | Medium | Resolved |
 | `KITH-7` | [M365 License Provisioning (Business Standard)](./Microsoft-365/KITH-07-M365-License-Provisioning.md) | Microsoft 365 | Sara Jack (`sjack04`) | Medium | Resolved |
 | `KITH-8` | [Shared Mailbox Delegation (support@karemit.com)](./Microsoft-365/KITH-08-Shared-Mailbox-Delegation.md) | Microsoft 365 | Sara Jack (`sjack04`) | Medium | Resolved |
 | `KITH-9` | [DNS Resolution Failure (Internal UNC Shares)](./Network-Troubleshooting/KITH-09-DNS-Resolution-Failure.md) | Network Troubleshooting | Mohamed Eslam (`meslam03`) | High | Resolved |
